@@ -15,6 +15,8 @@ git push # Shows login window. Click token tab. See also https://github.com/sett
 ## Access Token
 * https://github.com/settings/personal-access-tokens
 ```
+git push
+fatal: Authentication failed for 'https://github.com/steinertech/Analyze.git/'
 git push # Enter Token in dialog
 ```
 
